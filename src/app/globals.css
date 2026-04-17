@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-green-sage: #8CA397; /* Sage Green */
+  --color-medical-white: #F8FAFC; /* Medical White */
+  --color-charcoal: #334155; /* Soft Charcoal */
+  --color-charcoal-light: #475569;
+  
+  --font-sans: var(--font-montserrat);
+  --font-serif: var(--font-lora);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-charcoal antialiased selection:bg-green-sage selection:text-white;
+  }
+}

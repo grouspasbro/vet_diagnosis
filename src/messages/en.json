@@ -1,0 +1,112 @@
+{
+  "Hero": {
+    "Subtitle": "Premium Veterinary Care",
+    "Title1": "Excellence in",
+    "Title2": "Pet Health",
+    "Description": "Providing bespoke veterinary solutions with uncompromising dedication, precision, and an unyielding commitment to your pets.",
+    "CTA": "Book an Appointment"
+  },
+  "Services": {
+    "Title": "Our Services",
+    "Subtitle": "Specialized Care",
+    "List": [
+      {
+        "id": "internal-medicine",
+        "title": "Internal Medicine",
+        "description": "Comprehensive clinical examination, prevention, and management of chronic diseases with utmost personalization."
+      },
+      {
+        "id": "surgery",
+        "title": "Surgery",
+        "description": "Modern surgical procedures adhering to the highest standards of safety and anesthesia."
+      },
+      {
+        "id": "diagnostic-imaging",
+        "title": "Diagnostic Imaging",
+        "description": "Advanced digital radiography and ultrasound technology for high-precision diagnosis."
+      },
+      {
+        "id": "emergency",
+        "title": "Emergency 24/7",
+        "description": "Immediate and effective emergency response, ready to provide critical care at any hour."
+      },
+      {
+        "id": "laboratory",
+        "title": "Laboratory",
+        "description": "State-of-the-art in-house equipment for rapid and accurate hematological and biochemical results."
+      },
+      {
+        "id": "vaccinations",
+        "title": "Vaccinations",
+        "description": "Tailored vaccination protocols and preventative medicine to ensure your pet's lifelong health."
+      }
+    ]
+  },
+  "Navigation": {
+    "Home": "Home",
+    "Services": "Services",
+    "Library": "Health Articles",
+    "Team": "The Doctor",
+    "Contact": "Contact"
+  },
+  "Library": {
+    "Title": "Pet Health Library",
+    "Subtitle": "Knowledge Is Prevention",
+    "All": "All Articles",
+    "ReadMore": "Read Article",
+    "ComingSoon": "Full article coming soon.",
+    "Back": "Back to Library",
+    "Categories": {
+      "Dogs": "Dogs",
+      "Cats": "Cats",
+      "Exotic Pets": "Exotic Pets",
+      "General Care": "General Care"
+    }
+  },
+  "ContactPage": {
+    "Title": "Get In Touch",
+    "Subtitle": "Book Your Appointment",
+    "HoursTitle": "Opening Hours",
+    "Hours": "Mon-Fri: 9AM - 8PM | Sat: 9AM - 2PM",
+    "Form": {
+      "Name": "Full Name",
+      "Email": "Email Address",
+      "Phone": "Phone Number",
+      "PetType": "Pet Species / Breed",
+      "Message": "How can we assist you?",
+      "Send": "Send Request",
+      "Sending": "Sending...",
+      "Success": "Thank you! We will reach out to you shortly."
+    }
+  },
+  "Emergency": {
+    "Title": "24/7 Emergency Care",
+    "Subtitle": "Always Here For Your Pets",
+    "Description": "We are fully equipped to handle critical emergencies day or night. Do not hesitate to call us immediately if you suspect a life-threatening situation.",
+    "Phone": "6949 533 833 / 210 4916 374",
+    "CallToAction": "Call Emergency Now"
+  },
+  "Doctor": {
+    "Title": "Meet the Doctor",
+    "Subtitle": "Veterinarian - Surgeon",
+    "Name": "Dr. Ilias Grouspas",
+    "Bio": "Dr. Ilias Grouspas is a highly experienced Veterinarian - Surgeon specializing in Soft Tissue Surgery and Emergency Care. We prioritize utilizing high-level medical equipment to deliver personalized, compassionate care for every pet.",
+    "EducationText": "School of Veterinary Medicine, Aristotle University of Thessaloniki (AUTH)",
+    "PhilosophyText": "Our mission goes beyond treating illness; it's about fostering a lifelong bond of health and happiness between you and your pet.",
+    "Labels": {
+      "Education": "Education",
+      "Philosophy": "Philosophy of Care"
+    }
+  },
+  "Footer": {
+    "Mission": "Elevating veterinary care through compassion, precision, and state-of-the-art medicine.",
+    "QuickLinks": "Quick Links",
+    "ContactDetails": "Contact Us",
+    "Address": "Belogianni 114g, Nikaia, 184 54",
+    "Rights": "All rights reserved."
+  },
+  "Metadata": {
+    "Title": "Blueprint Vet | Premium Veterinary Care",
+    "Description": "Bespoke pet care and surgical excellence. Experience a modern, compassionate approach to veterinary medicine."
+  }
+}
